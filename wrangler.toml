@@ -5,7 +5,7 @@ keep_vars = true
 
 [[kv_namespaces]]
 binding = "KV"
-id = "7dd31fad4a404b7484fcb4f6588614c2"
+id = "a7085284085b4e99b7aabffe8b7e2e1e"
 
 [observability]
 enabled = true
